@@ -1,0 +1,4 @@
+Planning service: https://solver.planning.domains:5001/package/metric-ff-2.0/solve
+Domain: Depot, Problem: depotprob1817
+Planner output: {}No plan found in the planner output.
+Planner found 0 plan(s) in 33.606secs.

@@ -1,0 +1,19 @@
+fichero,dominio,problema,planificador,resuelto,acciones_plan,longitud,coste,expandidos,generados,evaluados,t_busqueda_s,t_traduccion_s,t_planificador_s,tiempo_total_servicio_s,landmarks,extra,bytes
+depots_16_dual-bfws.txt,depots,16,dual-bfws,si,49,49,49,2011,3640,,0.029699,,,3.134,,1-BFWS,3204
+depots_16_lama-first.txt,depots,16,lama-first,si,27,27,27,138,3088,139,0.01036,0.158,0.67,3.455,47,,13497
+depots_16_metric-ff.txt,depots,16,metric-ff,si,30,30,,,,226,0.03,,0.03,3.362,,"Enforced Hill-Climbing, if that fails then best-first search.",4999
+depots_22_dual-bfws.txt,depots,22,dual-bfws,si,153,153,153,34128,55316,,3.77218,,,8.599,,1-BFWS,9613
+depots_22_lama-first.txt,depots,22,lama-first,no,0,,,,,,,3.364,,33.099,105,,15969
+depots_22_metric-ff.txt,depots,22,metric-ff,no,0,,,,,,,,,33.606,,,215
+depots_7_dual-bfws.txt,depots,7,dual-bfws,si,33,33,33,711,1349,,0.005076,,,3.135,,1-BFWS,2576
+depots_7_lama-first.txt,depots,7,lama-first,si,23,23,23,230,2105,231,0.006427,0.064,0.58,3.497,38,,12201
+depots_7_metric-ff.txt,depots,7,metric-ff,no,0,,,,,,,,,,,,0
+rovers_10_dual-bfws.txt,rovers,10,dual-bfws,si,41,41,41,823,1712,,0.007398,,,3.153,,1-BFWS,3487
+rovers_10_lama-first.txt,rovers,10,lama-first,si,39,39,39,138,3124,139,0.004321,0.044,0.54,3.993,45,,16545
+rovers_10_metric-ff.txt,rovers,10,metric-ff,si,38,38,,,,200,0.0,,0.0,4.161,,"Enforced Hill-Climbing, if that fails then best-first search.",7090
+rovers_20_dual-bfws.txt,rovers,20,dual-bfws,si,96,96,96,13095,21420,,0.354089,,,4.986,,1-BFWS,7103
+rovers_20_lama-first.txt,rovers,20,lama-first,si,99,99,99,746,37608,747,0.035201,0.361,0.9,5.864,86,,30272
+rovers_20_metric-ff.txt,rovers,20,metric-ff,si,94,94,,,,1363,0.59,,0.6,3.814,,"Enforced Hill-Climbing, if that fails then best-first search.",14908
+rovers_30_dual-bfws.txt,rovers,30,dual-bfws,si,124,124,124,32975,51752,,1.94984,,,6.0,,1-BFWS,9096
+rovers_30_lama-first.txt,rovers,30,lama-first,si,119,119,119,1059,77854,1060,0.09146,1.561,2.2,5.681,50,,30393
+rovers_30_metric-ff.txt,rovers,30,metric-ff,si,116,116,,,,2756,3.83,,3.88,7.105,,"Enforced Hill-Climbing, if that fails then best-first search.",18108

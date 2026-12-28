@@ -1,0 +1,552 @@
+Planning service: https://solver.planning.domains:5001/package/lama-first/solve
+Domain: Rover, Problem: roverprob7182
+INFO     planner time limit: None
+INFO     planner memory limit: None
+
+INFO     Running translator.
+INFO     translator stdin: None
+INFO     translator time limit: None
+INFO     translator memory limit: None
+INFO     translator command line string: /usr/bin/python3 /workspace/downward/builds/release/bin/translate/translate.py domain problem --sas-file output.sas
+Parsing...
+Parsing: [0.000s CPU, 0.007s wall-clock]
+Normalizing task... [0.000s CPU, 0.000s wall-clock]
+Instantiating...
+Generating Datalog program... [0.000s CPU, 0.001s wall-clock]
+Normalizing Datalog program...
+Normalizing Datalog program: [0.010s CPU, 0.005s wall-clock]
+Preparing model... [0.000s CPU, 0.003s wall-clock]
+Generated 90 rules.
+Computing model... [0.120s CPU, 0.120s wall-clock]
+5406 relevant atoms
+25770 auxiliary atoms
+31176 final queue length
+37693 total queue pushes
+Completing instantiation... [0.070s CPU, 0.073s wall-clock]
+Instantiating: [0.210s CPU, 0.209s wall-clock]
+Computing fact groups...
+Finding invariants...
+35 initial candidates
+Finding invariants: [0.000s CPU, 0.003s wall-clock]
+Checking invariant weight... [0.000s CPU, 0.001s wall-clock]
+Instantiating groups... [0.000s CPU, 0.001s wall-clock]
+Collecting mutex groups... [0.000s CPU, 0.000s wall-clock]
+Choosing groups...
+169 uncovered facts
+Choosing groups: [0.000s CPU, 0.001s wall-clock]
+Building translation key... [0.000s CPU, 0.001s wall-clock]
+Computing fact groups: [0.000s CPU, 0.007s wall-clock]
+Building STRIPS to SAS dictionary... [0.000s CPU, 0.000s wall-clock]
+Building dictionary for full mutex groups... [0.010s CPU, 0.000s wall-clock]
+Building mutex information...
+Building mutex information: [0.000s CPU, 0.000s wall-clock]
+Translating task...
+Processing axioms...
+Simplifying axioms... [0.000s CPU, 0.000s wall-clock]
+Translator axioms removed by simplifying: 0
+Processing axioms: [0.000s CPU, 0.004s wall-clock]
+Translating task: [0.070s CPU, 0.074s wall-clock]
+1950 effect conditions simplified
+0 implied preconditions added
+Detecting unreachable propositions...
+0 operators removed
+0 axioms removed
+59 propositions removed
+Detecting unreachable propositions: [0.030s CPU, 0.035s wall-clock]
+Reordering and filtering variables...
+90 of 195 variables necessary.
+0 of 37 mutex groups necessary.
+3160 of 3976 operators necessary.
+0 of 0 axiom rules necessary.
+Reordering and filtering variables: [0.010s CPU, 0.009s wall-clock]
+Translator variables: 90
+Translator derived variables: 0
+Translator facts: 417
+Translator goal facts: 20
+Translator mutex groups: 0
+Translator total mutex groups size: 0
+Translator operators: 3160
+Translator axioms: 0
+Translator task size: 13375
+Translator peak memory: 49048 KB
+Writing output... [0.010s CPU, 0.013s wall-clock]
+Done! [0.360s CPU, 0.361s wall-clock]
+translate exit code: 0
+
+INFO     Running search (release).
+INFO     search stdin: output.sas
+INFO     search time limit: None
+INFO     search memory limit: None
+INFO     search command line string: /workspace/downward/builds/release/bin/downward --search 'let(hlm,landmark_sum(lm_factory=lm_reasonable_orders_hps(lm_rhw()),transform=adapt_costs(one),pref=false),let(hff,ff(transform=adapt_costs(one)),lazy_greedy([hff,hlm],preferred=[hff,hlm],cost_type=one,reopen_closed=false)))' --internal-plan-file sas_plan < output.sas
+[t=0.000113s, 12112 KB] reading input...
+[t=0.009585s, 12940 KB] done reading input!
+[t=0.010865s, 13336 KB] Initializing landmark sum heuristic...
+[t=0.010950s, 13336 KB] Generating landmark graph...
+[t=0.011112s, 13336 KB] Building a landmark graph with reasonable orders.
+[t=0.011239s, 13336 KB] Initializing Exploration...
+[t=0.011824s, 13480 KB] Generating landmarks using the RPG/SAS+ approach
+[t=0.027527s, 13612 KB] Landmarks generation time: 0.016427s
+[t=0.027585s, 13612 KB] Discovered 86 landmarks, of which 31 are disjunctive and 0 are conjunctive.
+[t=0.027604s, 13612 KB] 80 edges
+[t=0.027627s, 13612 KB] approx. reasonable orders
+[t=0.027685s, 13612 KB] Landmarks generation time: 0.016716s
+[t=0.027709s, 13612 KB] Discovered 86 landmarks, of which 31 are disjunctive and 0 are conjunctive.
+[t=0.027723s, 13612 KB] 80 edges
+[t=0.027739s, 13612 KB] Landmark graph generation time: 0.016800s
+[t=0.027752s, 13612 KB] Landmark graph contains 86 landmarks, of which 31 are disjunctive and 0 are conjunctive.
+[t=0.027770s, 13612 KB] Landmark graph contains 80 orderings.
+[t=0.028262s, 13612 KB] Simplifying 3792 unary operators... done! [2010 unary operators]
+[t=0.029022s, 13752 KB] time to simplify: 0.000785s
+[t=0.029131s, 13752 KB] Initializing additive heuristic...
+[t=0.029159s, 13752 KB] Initializing FF heuristic...
+[t=0.029210s, 13752 KB] Building successor generator...done!
+[t=0.029843s, 13888 KB] peak memory difference for successor generator creation: 136 KB
+[t=0.029867s, 13888 KB] time for successor generation creation: 0.000561s
+[t=0.029892s, 13888 KB] Variables: 90
+[t=0.029915s, 13888 KB] FactPairs: 417
+[t=0.029928s, 13888 KB] Bytes per state: 20
+[t=0.029968s, 13888 KB] Conducting lazy best first search, (real) bound = 2147483647
+[t=0.030050s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 51
+[t=0.030077s, 13888 KB] New best heuristic value for ff: 62
+[t=0.030092s, 13888 KB] g=0, 1 evaluated, 0 expanded
+[t=0.030129s, 13888 KB] Initial heuristic value for landmark_sum_heuristic: 51
+[t=0.030151s, 13888 KB] Initial heuristic value for ff: 62
+[t=0.030214s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 50
+[t=0.030237s, 13888 KB] g=1, 2 evaluated, 1 expanded
+[t=0.030421s, 13888 KB] New best heuristic value for ff: 61
+[t=0.030451s, 13888 KB] g=1, 5 evaluated, 4 expanded
+[t=0.030517s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 49
+[t=0.030539s, 13888 KB] g=2, 6 evaluated, 5 expanded
+[t=0.030607s, 13888 KB] New best heuristic value for ff: 60
+[t=0.030632s, 13888 KB] g=2, 7 evaluated, 6 expanded
+[t=0.030744s, 13888 KB] New best heuristic value for ff: 59
+[t=0.030768s, 13888 KB] g=3, 9 evaluated, 8 expanded
+[t=0.030833s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 48
+[t=0.030855s, 13888 KB] g=3, 10 evaluated, 9 expanded
+[t=0.031133s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 47
+[t=0.031161s, 13888 KB] g=4, 16 evaluated, 15 expanded
+[t=0.031371s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 46
+[t=0.031417s, 13888 KB] g=5, 20 evaluated, 19 expanded
+[t=0.031524s, 13888 KB] New best heuristic value for ff: 58
+[t=0.031549s, 13888 KB] g=6, 22 evaluated, 21 expanded
+[t=0.031610s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 45
+[t=0.031635s, 13888 KB] New best heuristic value for ff: 57
+[t=0.031648s, 13888 KB] g=7, 23 evaluated, 22 expanded
+[t=0.031712s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 44
+[t=0.031736s, 13888 KB] New best heuristic value for ff: 56
+[t=0.031750s, 13888 KB] g=8, 24 evaluated, 23 expanded
+[t=0.031813s, 13888 KB] New best heuristic value for ff: 55
+[t=0.031837s, 13888 KB] g=9, 25 evaluated, 24 expanded
+[t=0.031895s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 43
+[t=0.031918s, 13888 KB] g=9, 26 evaluated, 25 expanded
+[t=0.032023s, 13888 KB] New best heuristic value for ff: 54
+[t=0.032048s, 13888 KB] g=10, 28 evaluated, 27 expanded
+[t=0.032106s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 42
+[t=0.032128s, 13888 KB] g=10, 29 evaluated, 28 expanded
+[t=0.032358s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 41
+[t=0.032399s, 13888 KB] g=11, 34 evaluated, 33 expanded
+[t=0.032688s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 40
+[t=0.032731s, 13888 KB] g=12, 39 evaluated, 38 expanded
+[t=0.032876s, 13888 KB] New best heuristic value for ff: 53
+[t=0.032902s, 13888 KB] g=11, 42 evaluated, 41 expanded
+[t=0.033215s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 39
+[t=0.033242s, 13888 KB] g=13, 49 evaluated, 48 expanded
+[t=0.033651s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 38
+[t=0.033681s, 13888 KB] g=14, 58 evaluated, 57 expanded
+[t=0.033865s, 13888 KB] New best heuristic value for ff: 52
+[t=0.033891s, 13888 KB] g=15, 62 evaluated, 61 expanded
+[t=0.034154s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 37
+[t=0.034181s, 13888 KB] g=15, 68 evaluated, 67 expanded
+[t=0.034449s, 13888 KB] New best heuristic value for ff: 51
+[t=0.034478s, 13888 KB] g=16, 74 evaluated, 73 expanded
+[t=0.034665s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 36
+[t=0.034691s, 13888 KB] g=16, 78 evaluated, 77 expanded
+[t=0.035062s, 13888 KB] New best heuristic value for ff: 50
+[t=0.035087s, 13888 KB] g=17, 87 evaluated, 86 expanded
+[t=0.035511s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 35
+[t=0.035546s, 13888 KB] g=17, 96 evaluated, 95 expanded
+[t=0.036120s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 34
+[t=0.036147s, 13888 KB] g=18, 110 evaluated, 109 expanded
+[t=0.036461s, 13888 KB] New best heuristic value for ff: 49
+[t=0.036490s, 13888 KB] g=18, 117 evaluated, 116 expanded
+[t=0.036601s, 13888 KB] New best heuristic value for ff: 48
+[t=0.036626s, 13888 KB] g=19, 119 evaluated, 118 expanded
+[t=0.036731s, 13888 KB] New best heuristic value for ff: 47
+[t=0.036754s, 13888 KB] g=20, 121 evaluated, 120 expanded
+[t=0.036941s, 13888 KB] New best heuristic value for ff: 45
+[t=0.036966s, 13888 KB] g=21, 125 evaluated, 124 expanded
+[t=0.037364s, 13888 KB] New best heuristic value for ff: 44
+[t=0.037399s, 13888 KB] g=22, 134 evaluated, 133 expanded
+[t=0.038640s, 13888 KB] New best heuristic value for ff: 43
+[t=0.038684s, 13888 KB] g=24, 165 evaluated, 164 expanded
+[t=0.039421s, 13888 KB] New best heuristic value for ff: 42
+[t=0.039460s, 13888 KB] g=25, 182 evaluated, 181 expanded
+[t=0.039574s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 33
+[t=0.039604s, 13888 KB] g=26, 184 evaluated, 183 expanded
+[t=0.039874s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 32
+[t=0.039904s, 13888 KB] g=27, 190 evaluated, 189 expanded
+[t=0.040095s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 31
+[t=0.040126s, 13888 KB] g=28, 194 evaluated, 193 expanded
+[t=0.040532s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 30
+[t=0.040567s, 13888 KB] g=29, 203 evaluated, 202 expanded
+[t=0.040797s, 13888 KB] New best heuristic value for ff: 41
+[t=0.040826s, 13888 KB] g=27, 208 evaluated, 207 expanded
+[t=0.041091s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 29
+[t=0.041121s, 13888 KB] g=30, 214 evaluated, 213 expanded
+[t=0.041501s, 13888 KB] New best heuristic value for ff: 40
+[t=0.041538s, 13888 KB] g=28, 223 evaluated, 222 expanded
+[t=0.041685s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 28
+[t=0.041715s, 13888 KB] g=31, 226 evaluated, 225 expanded
+[t=0.042218s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 27
+[t=0.042248s, 13888 KB] g=32, 238 evaluated, 237 expanded
+[t=0.042801s, 13888 KB] New best heuristic value for ff: 39
+[t=0.042835s, 13888 KB] g=30, 251 evaluated, 250 expanded
+[t=0.042986s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 26
+[t=0.043015s, 13888 KB] g=33, 254 evaluated, 253 expanded
+[t=0.043529s, 13888 KB] New best heuristic value for ff: 38
+[t=0.043566s, 13888 KB] g=31, 265 evaluated, 264 expanded
+[t=0.043716s, 13888 KB] New best heuristic value for landmark_sum_heuristic: 25
+[t=0.043747s, 13888 KB] g=34, 268 evaluated, 267 expanded
+[t=0.044648s, 13996 KB] New best heuristic value for ff: 37
+[t=0.044684s, 13996 KB] g=33, 290 evaluated, 289 expanded
+[t=0.045112s, 13996 KB] New best heuristic value for ff: 36
+[t=0.045141s, 13996 KB] g=34, 300 evaluated, 299 expanded
+[t=0.045525s, 13996 KB] New best heuristic value for ff: 35
+[t=0.045568s, 13996 KB] g=35, 309 evaluated, 308 expanded
+[t=0.045935s, 13996 KB] New best heuristic value for ff: 34
+[t=0.045965s, 13996 KB] g=36, 318 evaluated, 317 expanded
+[t=0.046793s, 13996 KB] New best heuristic value for ff: 33
+[t=0.046829s, 13996 KB] g=38, 338 evaluated, 337 expanded
+[t=0.047435s, 13996 KB] New best heuristic value for landmark_sum_heuristic: 24
+[t=0.047475s, 13996 KB] g=36, 352 evaluated, 351 expanded
+[t=0.047806s, 13996 KB] New best heuristic value for ff: 32
+[t=0.047836s, 13996 KB] g=38, 360 evaluated, 359 expanded
+[t=0.047986s, 13996 KB] New best heuristic value for landmark_sum_heuristic: 23
+[t=0.048015s, 13996 KB] g=37, 363 evaluated, 362 expanded
+[t=0.048305s, 13996 KB] New best heuristic value for ff: 31
+[t=0.048333s, 13996 KB] g=39, 370 evaluated, 369 expanded
+[t=0.048755s, 13996 KB] New best heuristic value for ff: 30
+[t=0.048788s, 13996 KB] g=40, 380 evaluated, 379 expanded
+[t=0.049184s, 13996 KB] New best heuristic value for ff: 29
+[t=0.049214s, 13996 KB] g=41, 390 evaluated, 389 expanded
+[t=0.051746s, 14132 KB] New best heuristic value for ff: 28
+[t=0.051788s, 14132 KB] g=45, 454 evaluated, 453 expanded
+[t=0.052078s, 14132 KB] New best heuristic value for ff: 27
+[t=0.052108s, 14132 KB] g=46, 461 evaluated, 460 expanded
+[t=0.052244s, 14132 KB] New best heuristic value for landmark_sum_heuristic: 22
+[t=0.052285s, 14132 KB] g=47, 464 evaluated, 463 expanded
+[t=0.052463s, 14132 KB] New best heuristic value for ff: 26
+[t=0.052492s, 14132 KB] g=47, 468 evaluated, 467 expanded
+[t=0.052591s, 14132 KB] New best heuristic value for landmark_sum_heuristic: 21
+[t=0.052620s, 14132 KB] g=48, 470 evaluated, 469 expanded
+[t=0.052883s, 14132 KB] New best heuristic value for ff: 25
+[t=0.052930s, 14132 KB] g=48, 475 evaluated, 474 expanded
+[t=0.052991s, 14132 KB] New best heuristic value for landmark_sum_heuristic: 20
+[t=0.053019s, 14132 KB] g=49, 476 evaluated, 475 expanded
+[t=0.054950s, 14264 KB] New best heuristic value for landmark_sum_heuristic: 19
+[t=0.054997s, 14264 KB] g=51, 526 evaluated, 525 expanded
+[t=0.056050s, 14264 KB] New best heuristic value for ff: 24
+[t=0.056087s, 14264 KB] g=57, 553 evaluated, 552 expanded
+[t=0.056189s, 14264 KB] New best heuristic value for ff: 23
+[t=0.056219s, 14264 KB] g=58, 555 evaluated, 554 expanded
+[t=0.056316s, 14264 KB] New best heuristic value for ff: 22
+[t=0.056343s, 14264 KB] g=59, 557 evaluated, 556 expanded
+[t=0.056524s, 14264 KB] New best heuristic value for landmark_sum_heuristic: 18
+[t=0.056555s, 14264 KB] g=60, 561 evaluated, 560 expanded
+[t=0.056730s, 14264 KB] New best heuristic value for landmark_sum_heuristic: 17
+[t=0.056760s, 14264 KB] g=61, 565 evaluated, 564 expanded
+[t=0.058468s, 14264 KB] New best heuristic value for ff: 21
+[t=0.058503s, 14264 KB] g=64, 610 evaluated, 609 expanded
+[t=0.058598s, 14264 KB] New best heuristic value for ff: 20
+[t=0.058626s, 14264 KB] g=65, 612 evaluated, 611 expanded
+[t=0.058725s, 14264 KB] New best heuristic value for ff: 19
+[t=0.058749s, 14264 KB] g=66, 614 evaluated, 613 expanded
+[t=0.058878s, 14264 KB] New best heuristic value for landmark_sum_heuristic: 16
+[t=0.058907s, 14264 KB] g=67, 617 evaluated, 616 expanded
+[t=0.059069s, 14264 KB] New best heuristic value for landmark_sum_heuristic: 15
+[t=0.059097s, 14264 KB] g=68, 621 evaluated, 620 expanded
+[t=0.059694s, 14264 KB] New best heuristic value for landmark_sum_heuristic: 14
+[t=0.059731s, 14264 KB] g=70, 636 evaluated, 635 expanded
+[t=0.059827s, 14264 KB] New best heuristic value for ff: 18
+[t=0.059858s, 14264 KB] g=70, 638 evaluated, 637 expanded
+[t=0.060060s, 14264 KB] New best heuristic value for landmark_sum_heuristic: 13
+[t=0.060091s, 14264 KB] g=71, 643 evaluated, 642 expanded
+[t=0.060188s, 14388 KB] New best heuristic value for ff: 17
+[t=0.060223s, 14388 KB] g=71, 645 evaluated, 644 expanded
+[t=0.060675s, 14388 KB] New best heuristic value for landmark_sum_heuristic: 12
+[t=0.060711s, 14388 KB] g=74, 657 evaluated, 656 expanded
+[t=0.060880s, 14388 KB] New best heuristic value for landmark_sum_heuristic: 11
+[t=0.060908s, 14388 KB] g=75, 661 evaluated, 660 expanded
+[t=0.061248s, 14388 KB] New best heuristic value for ff: 15
+[t=0.061277s, 14388 KB] g=76, 670 evaluated, 669 expanded
+[t=0.061456s, 14388 KB] New best heuristic value for ff: 14
+[t=0.061488s, 14388 KB] g=78, 674 evaluated, 673 expanded
+[t=0.061617s, 14388 KB] New best heuristic value for landmark_sum_heuristic: 10
+[t=0.061645s, 14388 KB] g=79, 677 evaluated, 676 expanded
+[t=0.061804s, 14388 KB] New best heuristic value for landmark_sum_heuristic: 9
+[t=0.061833s, 14388 KB] g=80, 681 evaluated, 680 expanded
+[t=0.062481s, 14388 KB] New best heuristic value for ff: 13
+[t=0.062516s, 14388 KB] g=81, 698 evaluated, 697 expanded
+[t=0.062811s, 14388 KB] New best heuristic value for ff: 11
+[t=0.062840s, 14388 KB] g=83, 706 evaluated, 705 expanded
+[t=0.062933s, 14388 KB] New best heuristic value for landmark_sum_heuristic: 8
+[t=0.062961s, 14388 KB] g=82, 708 evaluated, 707 expanded
+[t=0.063117s, 14388 KB] New best heuristic value for ff: 10
+[t=0.063144s, 14388 KB] g=84, 712 evaluated, 711 expanded
+[t=0.063473s, 14388 KB] New best heuristic value for ff: 9
+[t=0.063510s, 14388 KB] g=85, 720 evaluated, 719 expanded
+[t=0.063815s, 14388 KB] New best heuristic value for landmark_sum_heuristic: 7
+[t=0.063845s, 14388 KB] g=87, 728 evaluated, 727 expanded
+[t=0.063898s, 14388 KB] New best heuristic value for ff: 8
+[t=0.063927s, 14388 KB] g=88, 729 evaluated, 728 expanded
+[t=0.063984s, 14388 KB] New best heuristic value for landmark_sum_heuristic: 6
+[t=0.064012s, 14388 KB] g=89, 730 evaluated, 729 expanded
+[t=0.064099s, 14388 KB] New best heuristic value for ff: 7
+[t=0.064122s, 14388 KB] g=90, 732 evaluated, 731 expanded
+[t=0.064210s, 14388 KB] New best heuristic value for landmark_sum_heuristic: 5
+[t=0.064236s, 14388 KB] g=91, 734 evaluated, 733 expanded
+[t=0.064287s, 14388 KB] New best heuristic value for ff: 6
+[t=0.064314s, 14388 KB] g=92, 735 evaluated, 734 expanded
+[t=0.064377s, 14388 KB] New best heuristic value for landmark_sum_heuristic: 4
+[t=0.064414s, 14388 KB] g=93, 736 evaluated, 735 expanded
+[t=0.064469s, 14388 KB] New best heuristic value for ff: 5
+[t=0.064491s, 14388 KB] g=93, 737 evaluated, 736 expanded
+[t=0.064583s, 14388 KB] New best heuristic value for landmark_sum_heuristic: 3
+[t=0.064611s, 14388 KB] g=94, 739 evaluated, 738 expanded
+[t=0.064664s, 14512 KB] New best heuristic value for ff: 4
+[t=0.064697s, 14512 KB] g=94, 740 evaluated, 739 expanded
+[t=0.064790s, 14512 KB] New best heuristic value for landmark_sum_heuristic: 2
+[t=0.064813s, 14512 KB] g=95, 742 evaluated, 741 expanded
+[t=0.064865s, 14512 KB] New best heuristic value for ff: 3
+[t=0.064892s, 14512 KB] g=95, 743 evaluated, 742 expanded
+[t=0.064977s, 14512 KB] New best heuristic value for landmark_sum_heuristic: 1
+[t=0.065000s, 14512 KB] New best heuristic value for ff: 2
+[t=0.065016s, 14512 KB] g=97, 745 evaluated, 744 expanded
+[t=0.065056s, 14512 KB] New best heuristic value for ff: 1
+[t=0.065081s, 14512 KB] g=98, 746 evaluated, 745 expanded
+[t=0.065124s, 14512 KB] Solution found!
+[t=0.065146s, 14512 KB] Actual search time: 0.035156s
+navigate rover7 waypoint16 waypoint10 (1)
+sample_rock rover7 rover7store waypoint10 (1)
+navigate rover6 waypoint4 waypoint1 (1)
+navigate rover6 waypoint1 waypoint23 (1)
+sample_soil rover6 rover6store waypoint23 (1)
+navigate rover7 waypoint10 waypoint15 (1)
+communicate_rock_data rover7 general waypoint10 waypoint15 waypoint1 (1)
+communicate_soil_data rover6 general waypoint23 waypoint23 waypoint1 (1)
+navigate rover4 waypoint16 waypoint22 (1)
+sample_rock rover4 rover4store waypoint22 (1)
+navigate rover3 waypoint3 waypoint12 (1)
+sample_rock rover3 rover3store waypoint12 (1)
+navigate rover2 waypoint3 waypoint18 (1)
+sample_rock rover2 rover2store waypoint18 (1)
+navigate rover4 waypoint22 waypoint16 (1)
+communicate_rock_data rover2 general waypoint18 waypoint18 waypoint1 (1)
+calibrate rover1 camera4 objective4 waypoint4 (1)
+drop rover3 rover3store (1)
+navigate rover4 waypoint16 waypoint15 (1)
+communicate_rock_data rover4 general waypoint22 waypoint15 waypoint1 (1)
+navigate rover3 waypoint12 waypoint3 (1)
+communicate_rock_data rover3 general waypoint12 waypoint3 waypoint1 (1)
+take_image rover1 waypoint4 objective0 camera4 high_res (1)
+calibrate rover1 camera4 objective4 waypoint4 (1)
+communicate_image_data rover1 general objective0 high_res waypoint4 waypoint1 (1)
+take_image rover1 waypoint4 objective2 camera4 high_res (1)
+calibrate rover1 camera4 objective4 waypoint4 (1)
+communicate_image_data rover1 general objective2 high_res waypoint4 waypoint1 (1)
+take_image rover1 waypoint4 objective3 camera4 colour (1)
+calibrate rover1 camera4 objective4 waypoint4 (1)
+communicate_image_data rover1 general objective3 colour waypoint4 waypoint1 (1)
+take_image rover1 waypoint4 objective5 camera4 high_res (1)
+calibrate rover1 camera4 objective4 waypoint4 (1)
+take_image rover1 waypoint4 objective7 camera4 colour (1)
+communicate_image_data rover1 general objective7 colour waypoint4 waypoint1 (1)
+communicate_image_data rover1 general objective5 high_res waypoint4 waypoint1 (1)
+navigate rover0 waypoint22 waypoint11 (1)
+sample_soil rover0 rover0store waypoint11 (1)
+navigate rover0 waypoint11 waypoint6 (1)
+navigate rover0 waypoint6 waypoint2 (1)
+communicate_soil_data rover0 general waypoint11 waypoint2 waypoint1 (1)
+navigate rover3 waypoint3 waypoint1 (1)
+navigate rover2 waypoint18 waypoint9 (1)
+navigate rover3 waypoint1 waypoint3 (1)
+drop rover2 rover2store (1)
+sample_rock rover2 rover2store waypoint9 (1)
+navigate rover2 waypoint9 waypoint18 (1)
+communicate_rock_data rover2 general waypoint9 waypoint18 waypoint1 (1)
+navigate rover3 waypoint3 waypoint1 (1)
+navigate rover3 waypoint1 waypoint4 (1)
+drop rover4 rover4store (1)
+navigate rover4 waypoint15 waypoint16 (1)
+navigate rover4 waypoint16 waypoint5 (1)
+navigate rover4 waypoint5 waypoint21 (1)
+navigate rover3 waypoint4 waypoint1 (1)
+navigate rover3 waypoint1 waypoint3 (1)
+sample_rock rover4 rover4store waypoint21 (1)
+navigate rover4 waypoint21 waypoint5 (1)
+communicate_rock_data rover4 general waypoint21 waypoint5 waypoint1 (1)
+navigate rover3 waypoint3 waypoint1 (1)
+navigate rover3 waypoint1 waypoint4 (1)
+drop rover4 rover4store (1)
+navigate rover4 waypoint5 waypoint16 (1)
+sample_rock rover4 rover4store waypoint16 (1)
+navigate rover4 waypoint16 waypoint5 (1)
+communicate_rock_data rover4 general waypoint16 waypoint5 waypoint1 (1)
+navigate rover3 waypoint4 waypoint7 (1)
+sample_soil rover3 rover3store waypoint7 (1)
+navigate rover3 waypoint7 waypoint4 (1)
+communicate_soil_data rover3 general waypoint7 waypoint4 waypoint1 (1)
+drop rover3 rover3store (1)
+navigate rover3 waypoint4 waypoint1 (1)
+navigate rover3 waypoint1 waypoint14 (1)
+sample_rock rover3 rover3store waypoint14 (1)
+communicate_rock_data rover3 general waypoint14 waypoint14 waypoint1 (1)
+drop rover3 rover3store (1)
+navigate rover3 waypoint14 waypoint1 (1)
+navigate rover3 waypoint1 waypoint4 (1)
+navigate rover3 waypoint4 waypoint7 (1)
+drop rover6 rover6store (1)
+sample_rock rover3 rover3store waypoint7 (1)
+navigate rover6 waypoint23 waypoint1 (1)
+navigate rover6 waypoint1 waypoint4 (1)
+navigate rover3 waypoint7 waypoint4 (1)
+communicate_rock_data rover3 general waypoint7 waypoint4 waypoint1 (1)
+navigate rover6 waypoint4 waypoint8 (1)
+sample_soil rover6 rover6store waypoint8 (1)
+navigate rover6 waypoint8 waypoint4 (1)
+navigate rover6 waypoint4 waypoint13 (1)
+drop rover6 rover6store (1)
+sample_soil rover6 rover6store waypoint13 (1)
+navigate rover6 waypoint13 waypoint4 (1)
+communicate_soil_data rover6 general waypoint13 waypoint4 waypoint1 (1)
+communicate_soil_data rover6 general waypoint8 waypoint4 waypoint1 (1)
+navigate rover6 waypoint4 waypoint20 (1)
+drop rover6 rover6store (1)
+sample_soil rover6 rover6store waypoint20 (1)
+navigate rover6 waypoint20 waypoint4 (1)
+communicate_soil_data rover6 general waypoint20 waypoint4 waypoint1 (1)
+[t=0.065168s, 14512 KB] Plan length: 99 step(s).
+[t=0.065168s, 14512 KB] Plan cost: 99
+[t=0.065168s, 14512 KB] Expanded 746 state(s).
+[t=0.065168s, 14512 KB] Reopened 0 state(s).
+[t=0.065168s, 14512 KB] Evaluated 747 state(s).
+[t=0.065168s, 14512 KB] Evaluations: 1494
+[t=0.065168s, 14512 KB] Generated 37608 state(s).
+[t=0.065168s, 14512 KB] Dead ends: 0 state(s).
+[t=0.065168s, 14512 KB] Number of registered states: 747
+[t=0.065168s, 14512 KB] Int hash set load factor: 747/1024 = 0.729492
+[t=0.065168s, 14512 KB] Int hash set resizes: 10
+[t=0.065168s, 14512 KB] Search time: 0.035201s
+[t=0.065168s, 14512 KB] Total time: 0.065168s
+Solution found.
+Peak memory: 14512 KB
+Remove intermediate file output.sas
+search exit code: 0
+
+INFO     Planner time: 0.90s
+
+
+Plan found:
+0.00000: (navigate rover7 waypoint16 waypoint10)
+0.00100: (sample_rock rover7 rover7store waypoint10)
+0.00200: (navigate rover6 waypoint4 waypoint1)
+0.00300: (navigate rover6 waypoint1 waypoint23)
+0.00400: (sample_soil rover6 rover6store waypoint23)
+0.00500: (navigate rover7 waypoint10 waypoint15)
+0.00600: (communicate_rock_data rover7 general waypoint10 waypoint15 waypoint1)
+0.00700: (communicate_soil_data rover6 general waypoint23 waypoint23 waypoint1)
+0.00800: (navigate rover4 waypoint16 waypoint22)
+0.00900: (sample_rock rover4 rover4store waypoint22)
+0.01000: (navigate rover3 waypoint3 waypoint12)
+0.01100: (sample_rock rover3 rover3store waypoint12)
+0.01200: (navigate rover2 waypoint3 waypoint18)
+0.01300: (sample_rock rover2 rover2store waypoint18)
+0.01400: (navigate rover4 waypoint22 waypoint16)
+0.01500: (communicate_rock_data rover2 general waypoint18 waypoint18 waypoint1)
+0.01600: (calibrate rover1 camera4 objective4 waypoint4)
+0.01700: (drop rover3 rover3store)
+0.01800: (navigate rover4 waypoint16 waypoint15)
+0.01900: (communicate_rock_data rover4 general waypoint22 waypoint15 waypoint1)
+0.02000: (navigate rover3 waypoint12 waypoint3)
+0.02100: (communicate_rock_data rover3 general waypoint12 waypoint3 waypoint1)
+0.02200: (take_image rover1 waypoint4 objective0 camera4 high_res)
+0.02300: (calibrate rover1 camera4 objective4 waypoint4)
+0.02400: (communicate_image_data rover1 general objective0 high_res waypoint4 waypoint1)
+0.02500: (take_image rover1 waypoint4 objective2 camera4 high_res)
+0.02600: (calibrate rover1 camera4 objective4 waypoint4)
+0.02700: (communicate_image_data rover1 general objective2 high_res waypoint4 waypoint1)
+0.02800: (take_image rover1 waypoint4 objective3 camera4 colour)
+0.02900: (calibrate rover1 camera4 objective4 waypoint4)
+0.03000: (communicate_image_data rover1 general objective3 colour waypoint4 waypoint1)
+0.03100: (take_image rover1 waypoint4 objective5 camera4 high_res)
+0.03200: (calibrate rover1 camera4 objective4 waypoint4)
+0.03300: (take_image rover1 waypoint4 objective7 camera4 colour)
+0.03400: (communicate_image_data rover1 general objective7 colour waypoint4 waypoint1)
+0.03500: (communicate_image_data rover1 general objective5 high_res waypoint4 waypoint1)
+0.03600: (navigate rover0 waypoint22 waypoint11)
+0.03700: (sample_soil rover0 rover0store waypoint11)
+0.03800: (navigate rover0 waypoint11 waypoint6)
+0.03900: (navigate rover0 waypoint6 waypoint2)
+0.04000: (communicate_soil_data rover0 general waypoint11 waypoint2 waypoint1)
+0.04100: (navigate rover3 waypoint3 waypoint1)
+0.04200: (navigate rover2 waypoint18 waypoint9)
+0.04300: (navigate rover3 waypoint1 waypoint3)
+0.04400: (drop rover2 rover2store)
+0.04500: (sample_rock rover2 rover2store waypoint9)
+0.04600: (navigate rover2 waypoint9 waypoint18)
+0.04700: (communicate_rock_data rover2 general waypoint9 waypoint18 waypoint1)
+0.04800: (navigate rover3 waypoint3 waypoint1)
+0.04900: (navigate rover3 waypoint1 waypoint4)
+0.05000: (drop rover4 rover4store)
+0.05100: (navigate rover4 waypoint15 waypoint16)
+0.05200: (navigate rover4 waypoint16 waypoint5)
+0.05300: (navigate rover4 waypoint5 waypoint21)
+0.05400: (navigate rover3 waypoint4 waypoint1)
+0.05500: (navigate rover3 waypoint1 waypoint3)
+0.05600: (sample_rock rover4 rover4store waypoint21)
+0.05700: (navigate rover4 waypoint21 waypoint5)
+0.05800: (communicate_rock_data rover4 general waypoint21 waypoint5 waypoint1)
+0.05900: (navigate rover3 waypoint3 waypoint1)
+0.06000: (navigate rover3 waypoint1 waypoint4)
+0.06100: (drop rover4 rover4store)
+0.06200: (navigate rover4 waypoint5 waypoint16)
+0.06300: (sample_rock rover4 rover4store waypoint16)
+0.06400: (navigate rover4 waypoint16 waypoint5)
+0.06500: (communicate_rock_data rover4 general waypoint16 waypoint5 waypoint1)
+0.06600: (navigate rover3 waypoint4 waypoint7)
+0.06700: (sample_soil rover3 rover3store waypoint7)
+0.06800: (navigate rover3 waypoint7 waypoint4)
+0.06900: (communicate_soil_data rover3 general waypoint7 waypoint4 waypoint1)
+0.07000: (drop rover3 rover3store)
+0.07100: (navigate rover3 waypoint4 waypoint1)
+0.07200: (navigate rover3 waypoint1 waypoint14)
+0.07300: (sample_rock rover3 rover3store waypoint14)
+0.07400: (communicate_rock_data rover3 general waypoint14 waypoint14 waypoint1)
+0.07500: (drop rover3 rover3store)
+0.07600: (navigate rover3 waypoint14 waypoint1)
+0.07700: (navigate rover3 waypoint1 waypoint4)
+0.07800: (navigate rover3 waypoint4 waypoint7)
+0.07900: (drop rover6 rover6store)
+0.08000: (sample_rock rover3 rover3store waypoint7)
+0.08100: (navigate rover6 waypoint23 waypoint1)
+0.08200: (navigate rover6 waypoint1 waypoint4)
+0.08300: (navigate rover3 waypoint7 waypoint4)
+0.08400: (communicate_rock_data rover3 general waypoint7 waypoint4 waypoint1)
+0.08500: (navigate rover6 waypoint4 waypoint8)
+0.08600: (sample_soil rover6 rover6store waypoint8)
+0.08700: (navigate rover6 waypoint8 waypoint4)
+0.08800: (navigate rover6 waypoint4 waypoint13)
+0.08900: (drop rover6 rover6store)
+0.09000: (sample_soil rover6 rover6store waypoint13)
+0.09100: (navigate rover6 waypoint13 waypoint4)
+0.09200: (communicate_soil_data rover6 general waypoint13 waypoint4 waypoint1)
+0.09300: (communicate_soil_data rover6 general waypoint8 waypoint4 waypoint1)
+0.09400: (navigate rover6 waypoint4 waypoint20)
+0.09500: (drop rover6 rover6store)
+0.09600: (sample_soil rover6 rover6store waypoint20)
+0.09700: (navigate rover6 waypoint20 waypoint4)
+0.09800: (communicate_soil_data rover6 general waypoint20 waypoint4 waypoint1)
+Metric: 0.09800000000000007
+Makespan: 0.09800000000000007
+States evaluated: undefined
+Planner found 1 plan(s) in 5.864secs.
